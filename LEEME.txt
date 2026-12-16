@@ -1,3 +1,6 @@
+En este codigo sirve para que se use en paragon y funcione la base de datos
+lo cual no tiene contraseña y el usuario es "root", el puerto es 3306
+
 CREATE DATABASE IF NOT EXISTS laboratorio_biogenic;
 USE laboratorio_biogenic;
 

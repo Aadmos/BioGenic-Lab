@@ -84,3 +84,5 @@ public abstract class MuestraBiologica implements Contenible {
         return codigo + " | Cepa: " + nombreCepa;
     }
 }
+
+//hijo

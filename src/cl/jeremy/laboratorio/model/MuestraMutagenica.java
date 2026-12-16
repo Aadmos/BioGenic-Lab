@@ -49,3 +49,5 @@ public class MuestraMutagenica extends MuestraBiologica {
         return "MuestraMutagenica";
     }
 }
+
+//subclase de muestra biologica

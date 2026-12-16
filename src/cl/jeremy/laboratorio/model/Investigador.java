@@ -46,3 +46,5 @@ public class Investigador {
         return idInvestigador + " - " + nombreCompleto;
     }
 }
+
+//padre asosiada a la muestrabiologica

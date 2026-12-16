@@ -1,3 +1,5 @@
+//
+
 package cl.jeremy.laboratorio.model;
 
 public class MuestraViral extends MuestraBiologica {
@@ -42,3 +44,5 @@ public class MuestraViral extends MuestraBiologica {
         return "MuestraViral";
     }
 }
+
+//subclase
