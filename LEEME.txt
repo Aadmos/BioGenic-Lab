@@ -1,0 +1,30 @@
+Basicamente el lo mismo que el primer codigo no cambia nada
+
+CREATE DATABASE IF NOT EXISTS laboratorio_biogenic;
+USE laboratorio_biogenic;
+
+CREATE TABLE investigador (
+    id_investigador VARCHAR(15) PRIMARY KEY,
+    nombre_completo VARCHAR(100) NOT NULL,
+    especialidad VARCHAR(60) NOT NULL
+);
+
+CREATE TABLE muestra_biologica (
+    codigo VARCHAR(10) PRIMARY KEY,
+    tipo VARCHAR(25) NOT NULL,
+    nombre_cepa VARCHAR(80) NOT NULL,
+    nivel_peligro INT NOT NULL,
+    estado VARCHAR(25) NOT NULL,
+    id_investigador VARCHAR(15) NOT NULL,
+    -- Datos propios de MuestraViral
+    tasa_contagio DOUBLE NULL,
+    requiere_crio BOOLEAN NULL,
+    -- Datos propios de MuestraMutagenica
+    masa_organica DOUBLE NULL,
+    tipo_tejido VARCHAR(30) NULL,
+    FOREIGN KEY (id_investigador) REFERENCES investigador(id_investigador)
+);
+
+-- Datos ficticios iniciales
+INSERT INTO investigador VALUES ('INV-01', 'Dra. Rebecca Chambers', 'Virología');
+INSERT INTO investigador VALUES ('INV-02', 'Dr. William Birkin', 'Genética Molecular');
