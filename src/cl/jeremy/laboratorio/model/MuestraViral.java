@@ -44,3 +44,5 @@ public class MuestraViral extends MuestraBiologica {
         return "MuestraViral";
     }
 }
+
+//subclase
