@@ -20,3 +20,4 @@ public class Main extends Application {
         launch(args);
     }
 }
+// main es el motor de java fx para que sirva el css
