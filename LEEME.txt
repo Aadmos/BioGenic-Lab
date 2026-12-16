@@ -1,4 +1,4 @@
-Basicamente el lo mismo que el primer codigo no cambia nada
+En este codigo sirve para que se use en paragon y funcione
 
 CREATE DATABASE IF NOT EXISTS laboratorio_biogenic;
 USE laboratorio_biogenic;
