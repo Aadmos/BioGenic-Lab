@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="cl.jeremy.laboratorio.controller.MainController" styleClass="root-pane">
+    <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+
+    <Label text="BIOGENIC LAB - CONTROL DE MUESTRAS BIOLÓGICAS" styleClass="titulo-principal"/>
+
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <TextField fx:id="txtBuscar" promptText="Buscar por código BIO-XXXX o investigador..." HBox.hgrow="ALWAYS"/>
+        <ComboBox fx:id="cmbFiltroTipo" prefWidth="170"/>
+        <Button text="+ Nueva Muestra" onAction="#onNuevaMuestra" styleClass="btn-primario"/>
+        <Button text="Editar" onAction="#onEditarMuestra"/>
+        <Button text="Eliminar" onAction="#onEliminarMuestra" styleClass="btn-peligro"/>
+    </HBox>
+
+    <TableView fx:id="tablaMuestras" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colCodigo" text="Código" prefWidth="100"/>
+            <TableColumn fx:id="colTipo" text="Tipo" prefWidth="135"/>
+            <TableColumn fx:id="colCepa" text="Cepa" prefWidth="140"/>
+            <TableColumn fx:id="colInvestigador" text="Investigador" prefWidth="180"/>
+            <TableColumn fx:id="colEstado" text="Estado" prefWidth="115"/>
+            <TableColumn fx:id="colRiesgo" text="Índice Riesgo" prefWidth="110"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="20" styleClass="barra-estado">
+        <Label fx:id="lblTotalMuestras" text="Muestras registradas: 0"/>
+        <Label fx:id="lblSumaRiesgo" text="Riesgo acumulado: 0.0 pts"/>
+    </HBox>
+</VBox>
