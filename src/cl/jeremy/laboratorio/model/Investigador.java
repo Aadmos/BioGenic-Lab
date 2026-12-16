@@ -46,4 +46,3 @@ public class Investigador {
         return idInvestigador + " - " + nombreCompleto;
     }
 }
-
