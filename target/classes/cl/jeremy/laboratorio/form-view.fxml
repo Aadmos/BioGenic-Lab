@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" prefWidth="420" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="cl.jeremy.laboratorio.controller.FormController" styleClass="root-pane">
+    <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+
+    <Label text="Ficha de Muestra Biológica" styleClass="titulo-principal"/>
+
+    <GridPane hgap="10" vgap="8">
+        <Label text="Tipo de Muestra:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cmbTipo" prefWidth="220" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Código (BIO-0000):" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtCodigo" promptText="BIO-1001" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Nombre Cepa:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtCepa" promptText="Ej: Cepa T-02" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Nivel Peligro (1-5):" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtNivel" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+        <Label text="Estado:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cmbEstado" prefWidth="220" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+        <Label text="Investigador:" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cmbInvestigador" prefWidth="220" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <CheckBox fx:id="chkNuevoInv" text="Registrar nuevo investigador ahora"/>
+    <VBox fx:id="boxNuevoInv" spacing="5" disable="true" styleClass="panel-seccion">
+        <TextField fx:id="txtInvId" promptText="ID Investigador (ej: INV-03)"/>
+        <TextField fx:id="txtInvNombre" promptText="Nombre Completo"/>
+        <TextField fx:id="txtInvEsp" promptText="Especialidad"/>
+    </VBox>
+
+    <VBox fx:id="boxViral" spacing="5" styleClass="panel-seccion">
+        <Label text="Datos Muestra Viral" styleClass="subtitulo"/>
+        <TextField fx:id="txtTasaContagio" promptText="Tasa contagio (0.1 - 10.0)"/>
+        <CheckBox fx:id="chkCrio" text="Requiere criogenia"/>
+    </VBox>
+
+    <VBox fx:id="boxMutagenica" spacing="5" styleClass="panel-seccion">
+        <Label text="Datos Muestra Mutagénica" styleClass="subtitulo"/>
+        <TextField fx:id="txtMasaOrganica" promptText="Masa orgánica en gramos"/>
+        <ComboBox fx:id="cmbTejido" prefWidth="220"/>
+    </VBox>
+
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Button text="Cancelar" onAction="#onCancelar"/>
+        <Button text="Guardar" onAction="#onGuardar" styleClass="btn-primario"/>
+    </HBox>
+</VBox>

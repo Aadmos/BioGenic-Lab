@@ -1,0 +1,48 @@
+
+
+.root-pane {
+    -fx-background-color: #161b22;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+.label {
+    -fx-text-fill: #e6edf3;
+}
+
+.titulo-principal {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #58a6ff;
+}
+
+.subtitulo {
+    -fx-font-weight: bold;
+    -fx-text-fill: #79c0ff;
+}
+
+.panel-seccion {
+    -fx-background-color: #21262d;
+    -fx-padding: 8;
+    -fx-background-radius: 5;
+    -fx-border-color: #30363d;
+}
+
+.button {
+    -fx-background-color: #30363d;
+    -fx-text-fill: #ffffff;
+    -fx-cursor: hand;
+}
+
+.btn-primario {
+    -fx-background-color: #1f6feb;
+}
+
+.btn-peligro {
+    -fx-background-color: #da3633;
+}
+
+.barra-estado {
+    -fx-background-color: #21262d;
+    -fx-padding: 8;
+    -fx-background-radius: 4;
+}
